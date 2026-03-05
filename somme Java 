@@ -1,0 +1,22 @@
+import java.util.Scanner;
+
+public class Factoriel {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.print("Entrez un entier positif : ");
+        int n = scanner.nextInt();
+
+        if (n < 0) {
+            System.out.println("Le factoriel n'est défini que pour les entiers positifs.");
+        } else {
+            long factoriel = 1;
+            for (int i = 1; i <= n; i++) {
+                factoriel *= i;
+            }
+            System.out.println(n + "! = " + factoriel);
+        }
+
+        scanner.close();
+    }
+}
